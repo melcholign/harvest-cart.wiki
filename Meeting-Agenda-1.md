@@ -1,5 +1,6 @@
 # Meeting Agenda I
 **Date/Time**: 30th September, 2024 at 11:30 PM
+
 **Location**: Discord
 
 ## Information Update / Reminders
