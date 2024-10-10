@@ -1,5 +1,5 @@
 # Meeting Agenda II
-**Date/Time**: 9th October, 2024 at 12:00 AM
+**Date/Time**: 10th October, 2024 at 10:30 PM
 
 **Location**: Discord
 
