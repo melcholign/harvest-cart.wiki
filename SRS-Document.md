@@ -18,53 +18,53 @@ The purpose of this platform is to combat ongoing inflation and dismantle the ex
 The product aims to create a transparent, efficient, and direct marketplace connecting farmers with consumers. It will eliminate middlemen, reducing the impact of inflation by offering fair prices to both producers and consumers. Farmers will be able to sell their organic products directly to buyers at competitive wholesale prices, ensuring higher earnings without being exploited by syndicates. Consumers will gain access to fresh, organic products in bulk directly from farmers at lower costs. The platform will emphasise sustainability and organic farming practices, fostering healthier food consumption while stabilising market prices.
 
 ## 1.5 Risk Definitions:
-### Technological Risks
+### 1.5.1 Technological Risks
 There could be system downtimes, data security breaches, and difficulties in maintaining smooth communication between farmers and consumers
-### Resistance from Syndicates
+### 1.5.2 Resistance from Syndicates
 The current syndicate system may attempt to undermine the platform’s operations, posing a significant risk to its success.
-### Agricultural Output Fluctuations
+### 1.5.3 Agricultural Output Fluctuations
 Changes in weather conditions or other environmental factors may impact product availability and prices.
-### Regulatory Compliance
+### 1.5.4 Regulatory Compliance
 Ensuring that the platform adheres to organic certification and food safety standards could present challenges.
-### Rural Infrastructure Limitations
+### 1.5.5 Rural Infrastructure Limitations
 Many farmers live in rural areas where internet connectivity may be poor, and they may lack the knowledge to fully utilise a digital platform. To address this, the platform will need to offer free digital training to farmers and deploy ground teams to assist with the collection and distribution of goods. However, this will incur significant additional costs.
 
 # 2. Overall Descriptions
 ## 2.1 User Classes
-### Customers
+### 2.1.1 Customers
 Customers are individuals who seek fresh, locally-sourced agricultural food commodities to purchase at affordable prices.
-### Farmers
+### 2.1.2 Farmers
 The farmers who sell their goods on the website since they want a syndicate-free outlet that accepts a reasonable price.
-### Delivery Service Providers
+### 2.1.3 Delivery Service Providers
 The third party services transport the perishable goods from farmers’ countryside regions to Dhaka, and from the warehouses to consumers.
 ## 2.2 User Characteristics
-### Customers
+### 2.2.1 Customers
 Customers value high-quality, fresh products, and prefer supporting small, local businesses. They may have moderate online shopping experience and expect a user-friendly interface for easy browsing and purchasing.
-### Farmers
+### 2.2.2 Farmers
 Young to middle-aged individuals who are farming in the countryside, must be sufficiently tech-literate to be able to interact with the website interface.
-### Delivery Service Providers
+### 2.2.3 Delivery Service Providers
 Delivery Service Providers (DSPs) are third-party logistics companies responsible for managing the transportation, tracking, and delivery of orders from sellers to customers, often using a network of delivery personnel.
 ## 2.3 User Needs
-### Customers
+### 2.3.1 Customers
 Customers need an easy-to-use online platform to find and buy fresh food directly from small farmers. They want clear product details, to know where their food comes from, and dependable delivery options. They also look for simple payment methods, updates on seasonal items, and clear order tracking.
-### Farmers
+### 2.3.2 Farmers
 Farmers require a fair selling price for their goods, an online storefront, a means of requesting delivery to their consumers and monitoring the status of the delivery, a digital transaction system to receive their payments quickly and conveniently.
-### Delivery Service Providers
+### 2.3.3 Delivery Service Providers
 Delivery Service Providers (DSPs) need efficient systems for receiving order assignments, managing delivery personnel, updating delivery statuses in real-time, handling cancellations or delays, and providing proof of delivery to ensure seamless order fulfillment and communication with the e-commerce platform.
 
 ## 2.4 Operating Environments
-### Hardware Requirements
+### 2.4.1 Hardware Requirements
 - A web server to host the website (e.g., a basic cloud server).
 - A database server to store product and user information.
 - User devices, including personal laptops or smartphones for accessing the site.
-### Software Requirements
+### 2.4.2 Software Requirements
 - Operating systems: Linux (e.g., Ubuntu) for server environments.
 - Web server software: Node server module.
 - Database management system: MySQL.
 - Development tools: HTML, CSS, JavaScript, React, NodeJS.
-### Network Environment
+### 2.4.3 Network Environment
 - A reliable internet connection to access the website and databases.
-### User Environment
+### 2.4.4 User Environment
 - Users accessing the website through various devices (desktops and smartphones).
 - Focus on a mobile-responsive design to ensure usability on different screen sizes.
 - Simple user interface for easy navigation and product browsing.
@@ -88,9 +88,12 @@ Delivery Service Providers (DSPs) need efficient systems for receiving order ass
 # 3. Requirements
 
 ## **3.1 Functional Requirements**
+
 ### **Customer: Create Account**
 As a customer, I want to create an account so that I can have a personalized experience and access all website features.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Accessing the Account Creation Form**
 - The customer can access the account creation form from the website.
 
@@ -110,7 +113,9 @@ As a customer, I want to create an account so that I can have a personalized exp
 - Once the account is successfully verified, the customer gains access to the website's personalized features.
 ### **Customer: Browse Products**
 As a customer, I want to browse through a selection of products so that I can discover new items to purchase.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Displaying Products**
 - Products are shown in card format on the homepage, displaying essential information such as name, seller, rating, price, and image.
 
@@ -131,7 +136,9 @@ As a customer, I want to browse through a selection of products so that I can di
 - Product pages display related or similar items to encourage further exploration.
 ### **Customer: Search Products**
 As a customer, I want to search for a specific product so that I can quickly find what I need.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Performing a Basic Search**
 - Users can search for products by entering a partial or full product name in the search field.
 - If no products match the search query, the system displays a message: "No products found matching your search."
@@ -153,7 +160,9 @@ As a customer, I want to search for a specific product so that I can quickly fin
 - The system updates the search results dynamically as sorting options are applied.
 ### **Customer: Rate Products**
 As a customer, I want to rate products that I have consumed to provide feedback and help others make informed decisions.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Rating Eligibility**
 - Customers can only rate a product after it has been delivered and consumed.
 
@@ -178,7 +187,9 @@ As a customer, I want to rate products that I have consumed to provide feedback 
 - Customers receive confirmation once their rating and review have been successfully recorded.
 ### **Customer: Read Ratings**
 As a customer, I want to read the ratings of products so that I can quickly make a judgment about which products to consider purchasing.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Displaying Average Ratings**
 - The average rating (out of 5) for a product is shown on both the product preview and its detailed product page.
 
@@ -198,7 +209,9 @@ As a customer, I want to read the ratings of products so that I can quickly make
 - Reviews marked as helpful by other customers are highlighted to emphasize valuable feedback.
 ### **Customer: Add Product to Basket**
 As a customer, I want to gather the products I want to buy in one place (basket) so that I can order them together.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Adding Products to Basket**
 - Customers can add products to the basket from both product cards and product pages.
 - Basket contents persist between browsing sessions until the order is placed.
@@ -219,7 +232,9 @@ As a customer, I want to gather the products I want to buy in one place (basket)
 - The system notifies customers when products are removed or quantities are adjusted due to stock changes.
 ### **Customer: Order Products**
 As a customer, I want to easily order the products I need.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Accessing Checkout**
 - Customers must proceed to checkout to place an order for the items in their basket.
 
@@ -247,7 +262,9 @@ As a customer, I want to easily order the products I need.
 - Upon successful order placement, customers are redirected to the order processing/tracking view.
 ### **Customer: Track Orders**
 As a customer, I want to track my orders so that I can stay informed about its status and know when it will be delivered.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Accessing Order Tracker**
 - Customers can track their orders by navigating to the “Order History” section after logging into their accounts.
 - Orders with status "Ongoing" are displayed in the order history.
@@ -266,7 +283,9 @@ As a customer, I want to track my orders so that I can stay informed about its s
 - Before the order status changes to "Out for Delivery", the delivery personnel contacts the customer via phone call to arrange delivery.
 ### **Customer: Cancel Order**
 As a customer, I want to be able to cancel my order so that I can avoid purchasing items I no longer want.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Cancellation through Notification**
 - The deliverer confirms the order with the customer.
 - Upon customer request to cancel, the deliverer notifies the system.
@@ -289,7 +308,9 @@ As a customer, I want to be able to cancel my order so that I can avoid purchasi
   - Final confirmation of the successful refund is sent via SMS and email.
 ### **Customer: Access Order History**
 As a customer, I want to view my order history so that I can monitor my expenditures and easily reorder products.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Viewing Order History**
 - When the customer navigates to the order history page, the system generates a paginated list of the most recent orders.
 - Each order summary includes:
@@ -324,7 +345,9 @@ As a customer, I want to view my order history so that I can monitor my expendit
 - Products listed in the order can be added to the cart and their quantities adjusted if they are available in stock.
 ### **Customer: Follow a Farmer**
 As a customer, I want to follow my favorite farmers to stay updated on new product listings, discount offers, and stock updates.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Following Farmers**
 - Customers can add a farmer as a favorite by clicking the favorite button on the farmer’s storefront or product pages.
 - Clicking the favorite button again removes the farmer from favorites.
@@ -340,7 +363,9 @@ As a customer, I want to follow my favorite farmers to stay updated on new produ
   - Releases sales promotions.
 ### **Farmer: Create Account**
 As a farmer, I want to create an account to manage my personal and business-related data conveniently in one place.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Accessing Account Creation**
 
 - Click the “Sign Up” link in the website header or the “Register” link on the Login page to access the account creation form.
@@ -368,7 +393,9 @@ As a farmer, I want to create an account to manage my personal and business-rela
 
 ### **Farmer: Set Up & Manage an Online Store**
 As a farmer, I want to sell products on a webpage that presents them in an organized manner to attract customers.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Account and Store Creation**
 
 - After creating a farmer’s account, the farmer must create a storefront.
@@ -409,7 +436,9 @@ As a farmer, I want to sell products on a webpage that presents them in an organ
 - Update stock quantities upon receiving product deliveries from the farmer.
 ### **Farmer: Receive Customer Feedback**
 As a farmer, I want to receive consumer feedback via reviews and ratings to evaluate product quality and build a reputation on the platform.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Customer Interaction**
 
 - Farmers can respond to customer reviews, expressing appreciation for positive feedback or addressing complaints.
@@ -428,7 +457,9 @@ As a farmer, I want to receive consumer feedback via reviews and ratings to eval
   - Trusted Seller: Achieved for having fewest bad reviews and issuing refunds when necessary.
 ### **Farmer: Get Product and Sales Notifications**
 As a Farmer, I want to be notified about the condition of my products and sales in crucial circumstances and receive regular updates.
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Product Notifications**
 
 - Farmers receive notifications when products are nearing spoilage and should be cleared off at a discount.
@@ -466,7 +497,9 @@ As a farmer, I want my products picked up and delivered to Dhaka, so that I can 
 ### **Farmer: Track Product Distribution**
 As a farmer, I want to track the delivery status of purchases from my store in real-time, ensuring products are delivered correctly and on schedule.
 
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 
 &nbsp;&nbsp;&nbsp;**Sales Tracker Page**
 
@@ -498,7 +531,9 @@ As a farmer, I want to track the delivery status of purchases from my store in r
 ### **DSP: Receive Order Shipment Requests**
 As a Delivery Service Provider (DSP), I want to receive and process order assignment requests efficiently to allocate appropriate deliverers.
 
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Order Assignment Request**
 
 - Upon order processing, the system automatically sends an assignment request to the DSP.
@@ -516,7 +551,9 @@ As a Delivery Service Provider (DSP), I want to receive and process order assign
 ### **DSP: Send Delivery Status Updates**
 As a Delivery Service Provider (DSP), I want to send real-time delivery status updates to the e-commerce platform, ensuring customers and sellers are informed about the progress of their orders.
 
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Delivery Status Updates**
 
 - The DSP sends status updates to the system at critical milestones:
@@ -531,7 +568,9 @@ As a Delivery Service Provider (DSP), I want to send real-time delivery status u
 ### **DSP: Notify Real-Time About Order Cancellation**
 As a Delivery Service Provider (DSP), I want to notify the e-commerce platform in real-time when an order is canceled or returned, so appropriate actions can be triggered automatically.
 
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Order Cancellation Request**
 
 - The delivery driver can request an order cancellation upon receiving notification from the customer that they no longer want the order.
@@ -554,7 +593,9 @@ As a Delivery Service Provider (DSP), I want to notify the e-commerce platform i
 ### **DSP: Provide Proof of Delivery**
 As a Delivery Service Provider (DSP), I want to provide proof of delivery to the e-commerce platform, so it can update the order status to "delivered" for the customer and seller.
 
-#### **ACCEPTANCE CRITERIA**
+
+**ACCEPTANCE CRITERIA**
+
 &nbsp;&nbsp;&nbsp;**Submission of Proof of Delivery (POD)**
 
 - After completing the delivery, the DSP submits proof of delivery to the e-commerce platform.
@@ -571,12 +612,10 @@ As a Delivery Service Provider (DSP), I want to provide proof of delivery to the
 
 - The e-commerce platform notifies both the customer and seller about the updated order status.
 
-
-
 ## 3.2 Non-functional requirements
-### Performance
+### 3.2.1 Performance
 Many rural areas of Bangladesh lack smooth, fast internet. Our website will sport a lightweight UI to reduce long load times caused by any such poor network.
-### Accessibility
+### 3.2.2 Accessibility
 Most Bangladeshi farmers are not proficient in English and technology due to cultural and financial factors. Hence our website will default to Bengali language and contain an extensive help page which guides them through each key feature.
-### Security
+### 3.2.3 Security
 Any online transaction will be performed by highly trusted third party financial services.
