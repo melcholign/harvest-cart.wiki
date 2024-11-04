@@ -20,5 +20,5 @@
 
 | Actions | Allocated Team Member(s) | Deadline           |
 |---------|--------------------------|--------------------|
-| 1       | FD, FZ, AB               | [Tentative]        |
-| 2       | FD, AB                   | [Tentative]        |
+| 1       | FD, FZ, AB               | 11-11-2024         |
+| 2       | FD, AB                   | 04-11-2024         |
