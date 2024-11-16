@@ -34,7 +34,7 @@
 
 | Team Member | Issues |
 |-|-|
-| FD | Lack of expertise in testing and organizing backend code. |
+| FD | Lack of expertise in testing a web app's backend code. |
 | AB | Lack of familiarity with MVC architecture. |
 | FZ | Unable to allocate time towards working on the project. |
 
