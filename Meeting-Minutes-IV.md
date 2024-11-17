@@ -8,7 +8,9 @@ Start Time: 11:40 PM
 End Time: 12:30 AM
 
 ## Decisions
-- Jest will be the testing framework the team will use in unit testing of both frontend and backend codes
+- The team will use the following frameworks and libraries to unit test frontend and backend code:
+    - Frontend: Jest, React Testing Library
+    - Backend: Jest, SuperTest
 - Trello will be used to create and access backlogs.
 - Scrum meetings will be held every two days at 11:30 PM.
 - Feature Branch workflow will be used in Git and GitHub to coordinate teamwork. Feature branches will be merged into a develop branch at the end of each sprint or whenever suitable. Pushes to GitHub will be sent only after completing each feature and commits will be made only upon completing each task for a feature. The commit message should include a heading with the task that is completed with optional details in the body.
