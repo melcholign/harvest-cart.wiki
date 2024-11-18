@@ -22,13 +22,10 @@
 | Team Member | Tasks |
 |-|-|
 | FD | Complete the implementation of the customer account creation. |
-|    | Implement the product search functionality. |
 |    | Enable customers to add products to basket. |
 | AB | Complete the implementation of the farmer account creation. |
 |    | Provide methods for farmers to set up and manage their online stores. |
-|    | Implement shipment event handling from farmers' end. |
-| FZ | Implement order tracking. |
-|    | Provide customers with order cancellation mechanism. |
+| FZ | Implement the product search functionality. |
 
 ### Issues / Impediments to Work
 
