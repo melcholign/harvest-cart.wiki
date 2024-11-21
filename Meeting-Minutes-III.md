@@ -12,10 +12,8 @@ End Time: 12:50 AM
 ## Actions
 1. Research JavaScript testing frameworks.
 2. Study SOLID principles.
-3. Design the initial version of domain model.
 
 | Actions | Allocated Team Member(s) | Deadline           |
 |---------|--------------------------|--------------------|
 | 1       | FD, AB                   | 11-11-2024         |
 | 2       | FD, AB, FZ               | 11-10-2024         |
-| 3       | FD, AB                   | 11-10-2024         |
