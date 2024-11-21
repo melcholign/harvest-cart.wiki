@@ -12,6 +12,5 @@ Location: Discord
 - Choose the software process model to follow during software development.
 
 ## General Items
-- Allocate 1/2 members to research JavaScript testing frameworks that can enable unit testing of both backend and frontend code.
+- Allocate 1/2 members to research JavaScript testing frameworks that can enable unit testing of backend code.
 - Discuss the software development and design principles to study for the purpose of applying them in writing clean and maintainable code.
-- Plan the designing of the domain model for the system to be built.
