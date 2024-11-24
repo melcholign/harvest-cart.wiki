@@ -1,5 +1,5 @@
 # Sprint I Standup Meeting II
-**Date/Location:** 23/11/2024, Discord
+**Date/Location:** 19/11/2024, Discord
 
 **Meeting Duration:** 11:30 pm - 11:50 pm
 
