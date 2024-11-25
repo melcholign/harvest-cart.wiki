@@ -115,3 +115,46 @@ Tasks:
 **Owner:** Faiyad Hossain (FD), Abrar Ur Alam (AB), Fazle Rabby Foysal (FZ) 
 
 **Deadline:** 02-12-24
+
+---
+### 7. Farmer:  Set Up & Manage Online Store
+As a farmer, I want to sell products on a webpage that presents them in an organized manner to attract customers.
+
+**Tasks:**
+- Create model for store
+- Create model for product
+- Create model for rating
+- Create controller for store
+- Create controller for product
+- Create controller for rating
+- Create router for store
+- Create router for product
+- Create router for rating
+- Create makeshift farmer's view for store
+- Create makeshift farmer's view for product
+- Create makeshift farmer's view for rating
+
+**Owner:** Abrar Ur Alam (AB)
+
+**Deadline:** 25-11-24
+
+---
+### 8. Farmer:  Restock requests
+As a farmer, I want my products picked up and shipped to Dhaka, so that I can restock my store efficiently.
+
+**Tasks:**
+- Add restock button to store view
+- Create restock page, functional with UI that provides data fields to specify pickup address and quantity of products to be shipped and restocked   
+- Create restock schema
+- Create restock model
+- Create restock controller
+- Create deliverer schema
+- Create deliverer model
+- Create deliverer controller
+- Along with the restock request show the deliverer's info such as contact number, arrival time and name
+- Define restock controller in such manner, that deliverer's arrival sends an email to the farmer.
+- Define restock controller in such manner, that shipment's successful restock at warehouse send an email to the farmer.
+
+**Owner:** Abrar Ur Alam (AB)
+
+**Deadline:** 25-11-24
