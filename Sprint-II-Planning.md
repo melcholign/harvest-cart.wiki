@@ -1,7 +1,7 @@
 ## Meeting Overview
 **Purpose:** Sprint II Planning
 
-**Date/Location:** 25-11-2024, Discord
+**Date/Location:** 23-11-2024, Discord
 
 **Attendees:** Faiyad Hossain (FD), Abrar Ur Alam (AB), Fazle Rabby Foysal (FZ)
 
