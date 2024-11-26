@@ -26,11 +26,11 @@ Allow customers to search, order, and rate products, and farmers to better manag
 As a customer, I want to easily order the products I need.
 
 **Tasks:**
-- Create a model representing an order.
+- Create a model representing a checkout.
 - Create a model that handles payments.
 - Define a controller that allows customers to affect the checkout state (managing shipping information and choosing payment method).
 - Ensure that the controller reduces the stock level of a product by the amount allocated in the basket as the checkout process is initiated.
-- Ensure that the controller copies of the information of the basket into the order model, and deletes it from the basket model.
+- Ensure that the controller copies of the information of the basket into the checkout model, and deletes it from the basket model.
 - Implement a rollback mechanism that restores the stock level of the product as well as the basket if checkout fails.
 - Define a controller that allows customers to make payments.
 - Implement a method of sending invoice to customer's email once the order is placed.
@@ -46,6 +46,7 @@ As a customer, I want to easily order the products I need.
 As a customer, I want to track my orders so that I can stay informed about its status and know when it will be delivered.
 
 **Tasks:**
+- Create an order model.
 - Define a controller that allows customer's to view and manage their order once it has been placed.
 - Implement the feature to send emails to customers whenever their order status changes.
 - Provide the ability to email and print an invoice of the order.
