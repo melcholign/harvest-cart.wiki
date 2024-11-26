@@ -13,7 +13,7 @@
 
 | Team Member | Tasks |
 |-|-|
-| FD | Created model representing an order. |
+| FD | Created model representing an checkout. |
 |    | Defined controller for handling checkout. |
 | AB | Refined controller for store. | 
 |    | Created router for store.    |
@@ -27,7 +27,7 @@
 | FD | Handle checkout failure. |
 |    | Create payment model, controller, and API endpoints. |
 |    | Implement invoice sender. |
-|    | Start working on order cancellation mechanism. |
+|    | Start working on order tracking mechanism. |
 | AB | Create deliverer model, controller, and router. |
 |    | Create restock model, controller, and router. | 
 | FZ | Implement filtering, and sorting methods for search. |
