@@ -39,7 +39,7 @@
 | Team Member | Issues |
 |-|-|
 | FD | Struggled to ensure that checkout process occurs as a single transaction. |
-| AB | ... |
+| AB | Difficulty deciding optimal routes for store and product |
 | FZ | N / A |
 
 ## Next Standup Meeting
