@@ -14,8 +14,9 @@
 | Team Member | Tasks |
 |-|-|
 | FD | Created models to handle payment, online transactions, and payment cards. |
-|    | Created and refined payment controller, and integrate it with checkout. |
-| AB | |
+|    | Created and refined payment controller and integrated it with checkout. |
+| AB | Added image upload functionality for stores, products and farmers. |
+|    | Transferred some input validations from controller to model layer (for simplifying and generalizing code). |
 | FZ | |
 
 ### Planned Work Until Next Meeting
@@ -25,7 +26,9 @@
 | FD | Implement order model, and controller. |
 |    | Implement order cancellation mechanism. |
 |    | Start working on UI. |
-| AB |  |
+| AB | Format code according to coding standards. |
+|    | Add JSDocs documentation to all methods. |
+|    | Create restock model, controller, and router. |
 | FZ |  |
 |    |  |
 
@@ -34,7 +37,8 @@
 | Team Member | Issues |
 |-|-|
 | FD | Struggled with implementing digital payment. |
-| AB |  |
+| AB | struggled configuring multer so it stores images in unique directories |
+|    | could not validate multer file destination before saving images, due to req.body being unparsed|
 | FZ |  |
 
 ## Next Standup Meeting
