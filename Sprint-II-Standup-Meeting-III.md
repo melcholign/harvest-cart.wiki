@@ -17,7 +17,8 @@
 |    | Created and refined payment controller and integrated it with checkout. |
 | AB | Added image upload functionality for stores, products and farmers. |
 |    | Transferred some input validations from controller to model layer (for simplifying and generalizing code). |
-| FZ | |
+| FZ | Established API endpoint for search.|
+|    | Added rating functionality in product controller.|
 
 ### Planned Work Until Next Meeting
 
@@ -29,8 +30,7 @@
 | AB | Format code according to coding standards. |
 |    | Add JSDocs documentation to all methods. |
 |    | Create restock model, controller, and router. |
-| FZ |  |
-|    |  |
+| FZ |  Fully Implement Search and rate products and design UI.|
 
 ### Issues / Impediments to Work
 
@@ -39,7 +39,8 @@
 | FD | Struggled with implementing digital payment. |
 | AB | struggled configuring multer so it stores images in unique directories |
 |    | could not validate multer file destination before saving images, due to req.body being unparsed|
-| FZ |  |
+| FZ | Faced query optimization issues for search; resolved with database indexing.|  
+|    | Encountered concurrency problems in ratings; fixed with locking mechanisms.|
 
 ## Next Standup Meeting
 **Name**: Sprint II Standup Meeting IV
