@@ -16,7 +16,7 @@
 | FD | Handle checkout failure. |
 |    | Implement invoice sender. |
 |    | Decoupled the code. |
-| AB | Create deliverer model, controller, and router. |
+| AB |  |
 | FZ | Implement filtering, and sorting methods for search. |
 
 ### Planned Work Until Next Meeting
@@ -26,7 +26,7 @@
 | FD | Create payment model, controller, and API endpoints. |
 |    | Start working on order tracking mechanism. |
 |    | Simulate order tracking to demonstrate the feature. |
-| AB | Create restock model, controller, and router. |
+| AB | |
 | FZ | Establish API endpoint for search. |
 |    | Add rating functionality in product controller. |
 
